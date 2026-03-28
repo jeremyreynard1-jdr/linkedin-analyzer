@@ -1,0 +1,15 @@
+node_modules/
+.env.local
+.env
+
+# database
+profiles.db
+profiles.db-shm
+profiles.db-wal
+
+# next.js
+.next/
+out/
+
+# vercel
+.vercel
